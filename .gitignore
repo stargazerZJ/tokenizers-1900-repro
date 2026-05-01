@@ -1,0 +1,6 @@
+/vendor/
+/repro_canonical/target/
+/repro_canonical/Cargo.lock
+/results/
+/.cache/*.tar.gz
+/data/qwen25-7b.tokenizer.json

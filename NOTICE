@@ -1,0 +1,18 @@
+tokenizers-1900-repro
+Copyright 2026 the tokenizers-1900-repro authors.
+
+This product includes software developed by the Hugging Face team
+(https://github.com/huggingface/tokenizers), licensed under the
+Apache License, Version 2.0. The setup.sh script fetches source
+tarballs of huggingface/tokenizers at commits 618eb38 (parent of
+PR #2028) and bcdd25b9 (PR #2028 merged into main), and applies
+the patch from the open PR #2029 on top of the latter to produce
+the `vendor/tokenizers-fix2` tree. The .cache/pr2028.diff and
+.cache/pr2029.diff files in this repository are copies of the
+public diffs of those PRs, included for reproducibility.
+
+This product also includes the tokenizer file
+qwen25-7b.tokenizer.json, downloaded by data/download.sh from the
+Qwen/Qwen2.5-7B-Instruct model card on Hugging Face Hub. The
+Qwen2.5 model and its tokenizer are licensed under the Apache
+License, Version 2.0 by Alibaba Cloud.
